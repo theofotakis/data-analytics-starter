@@ -1,0 +1,6 @@
+report_name,format,frequency,audience,owner
+Αναφορά Α,Excel,Μηνιαία,CFO,[Υπεύθυνος]
+Αναφορά Β,SoftOne,Εβδομαδιαία,Finance team,[Υπεύθυνος]
+Αναφορά Γ,Dashboard,Ημερήσια,CFO,[Υπεύθυνος]
+Αναφορά Δ,PDF,Μηνιαία,Finance team,[Υπεύθυνος]
+Αναφορά Ε,Excel,Ad hoc,CFO,[Υπεύθυνος]

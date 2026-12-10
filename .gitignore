@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Environment / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Real data exports — never commit (synthetic examples live in examples/)
+data/*.xlsx
+data/*.xls
+data/*.csv
+data/*.parquet
+
+# Notebook checkpoints and local output
+.ipynb_checkpoints/
+output/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
